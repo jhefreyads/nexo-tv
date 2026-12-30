@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Nexo TV">
+  <circle cx="18" cy="18" r="18" fill="#0B1020"/>
+  <path fill="#35D0FF" d="M8 27V9h4l12 11V9h4v18h-4L12 16v11z"/>
+  <path fill="#A78BFA" d="M24 9h4v4l-4-4z"/>
+</svg>

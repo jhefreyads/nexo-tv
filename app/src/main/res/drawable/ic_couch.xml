@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nexo TV custom neon mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <path android:fillColor="#0B1020" android:pathData="M18,0A18,18 0,1 0,18 36A18,18 0,1 0,18 0" />
+    <path android:fillColor="#35D0FF" android:pathData="M8,27V9h4l12,11V9h4v18h-4L12,16v11z" />
+    <path android:fillColor="#A78BFA" android:pathData="M24,9h4v4l-4,-4z" />
+</vector>

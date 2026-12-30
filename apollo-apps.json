@@ -1,0 +1,43 @@
+{
+  "env": {},
+  "apps": [
+    {
+      "name": "Grand Theft Auto V Enhanced",
+      "cmd": "\"F:\\Games\\Rockstar Games\\Grand Theft Auto V Enhanced\\PlayGTAV.exe\"",
+      "working-dir": "F:\\Games\\Rockstar Games\\Grand Theft Auto V Enhanced",
+      "auto-detach": true,
+      "wait-all": true,
+      "exit-timeout": 10,
+      "elevated": true,
+      "allow-client-commands": false,
+      "virtual-display": true,
+      "use-app-identity": true,
+      "image-path": "C:\\Program Files\\Apollo\\config\\gta-v-enhanced.png"
+    },
+    {
+      "name": "Split Fiction",
+      "cmd": "\"F:\\Games\\Split Fiction\\Split\\Binaries\\Win64\\SplitFiction.exe\"",
+      "working-dir": "F:\\Games\\Split Fiction",
+      "auto-detach": true,
+      "wait-all": true,
+      "exit-timeout": 10,
+      "elevated": true,
+      "allow-client-commands": false,
+      "virtual-display": true,
+      "use-app-identity": true,
+      "image-path": "C:\\Program Files\\Apollo\\config\\split-fiction.png"
+    },
+    {
+      "name": "Middle-earth: Shadow of Mordor",
+      "cmd": "\"C:\\Program Files (x86)\\Steam\\steam.exe\" -applaunch 241930",
+      "working-dir": "F:\\SteamLibrary\\steamapps\\common\\ShadowOfMordor",
+      "auto-detach": true,
+      "wait-all": true,
+      "exit-timeout": 10,
+      "elevated": false,
+      "allow-client-commands": false,
+      "virtual-display": true,
+      "use-app-identity": true
+    }
+  ]
+}
